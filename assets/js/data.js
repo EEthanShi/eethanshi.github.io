@@ -18,7 +18,7 @@
  * BibTeX lives in bibtex.js, keyed by id. Papers without an entry get one generated from these fields.
  */
 window.SITE = {
-  updated: "2026-11",
+  updated: "2026-12",
 
   profiles: {
     scholar: ""
@@ -57,9 +57,10 @@ window.SITE = {
   ],
 
   news: [
+    { date: "2026-12", html: "New preprint: <a href=\"#pub-fno_cf\" data-pub=\"fno_cf\">Don’t Worry About the Future, Live in the Present</a>, showing that FNO is already a strong baseline for learning SPDEs (<a href=\"#video-fno-cf\">watch the video</a>)." },
     { date: "2026-11", html: "<a href=\"#pub-concord\" data-pub=\"concord\">CONCORD</a>, concept-oriented graph-coupled dynamics for interpretable time-series forecasting, accepted at <strong>Nature Communications</strong>." },
     { date: "2026-11", html: "<em>What Grothendieck Knew About Word Substitutions: How Loose Is Certified Accuracy?</em> accepted to the Findings of <strong>EACL 2027</strong> (<a href=\"https://openreview.net/forum?id=AVzJpESh5E\">OpenReview</a>)." },
-    { date: "2026-10", html: "New preprint: <a href=\"#pub-plato_aristotle\" data-pub=\"plato_aristotle\">From Plato to Aristotle</a>, toward a general theory of representation hypotheses (<a href=\"#video\">watch the video</a>)." },
+    { date: "2026-10", html: "New preprint: <a href=\"#pub-plato_aristotle\" data-pub=\"plato_aristotle\">From Plato to Aristotle</a>, toward a general theory of representation hypotheses (<a href=\"#video-plato\">watch the video</a>)." },
     { date: "2026-09", html: "Three papers accepted at <strong>NeurIPS 2026</strong>: <a href=\"#pub-spdebench\" data-pub=\"spdebench\">SPDEBench</a>, <a href=\"#pub-relgs\" data-pub=\"relgs\">RelGS</a> and <a href=\"#pub-loft\" data-pub=\"loft\">LOFT</a>." },
     { date: "2026-09", html: "Accepted papers are out for the <a href=\"https://eethanshi.github.io/stochastic-dynamics-2026/\">NeurIPS 2026 Workshop on AI for Stochastic Dynamics</a>, which I am organizing as Program Chair. See you in Sydney on 11 December." },
     { date: "2026-08", html: "Our survey on <a href=\"#pub-oversquashing\" data-pub=\"oversquashing\">over-squashing in graph neural networks</a> is published in <strong>IEEE TPAMI</strong>." },
@@ -246,6 +247,15 @@ window.SITE = {
       venue: "NeurIPS 2026 Workshop", venueFull: "NeurIPS 2026 Workshop on AI for Stochastic Dynamics", type: "workshop", status: "published", year: 2026,
       topics: ["geometry"],
       links: { openreview: "https://openreview.net/forum?id=Tq62MyX4US" }
+    },
+    {
+      id: "fno_cf", short: "FNO-CF",
+      title: "Don’t Worry About the Future, Live in the Present: FNO Is Already a Strong Baseline for Learning SPDEs",
+      authors: ["Dai Shi", "Luke Thompson", "Zhiyong Wang", "Junbin Gao", "José Miguel Hernández-Lobato"],
+      venue: "arXiv", type: "preprint", status: "preprint", year: 2026,
+      topics: ["stochastic"], selected: true,
+      links: { arxiv: "https://arxiv.org/abs/2612.27907", code: "https://github.com/EEthanShi/FNO-is-already-clean", video: "#video-fno-cf" },
+      tldr: "The weak performance of FNO on SPDEs stems mainly from supplying the entire Brownian trajectory at every space-time point. FNO-CF takes the instantaneous increment instead, improves on FNO by up to an order of magnitude and surpasses NORS on the singular dynamical Φ<sup>4</sup><sub>2</sub> model. BPHZ-Renorm, the first package for BPHZ renormalisation of model feature vectors, reduces the error of NORS by up to another order of magnitude."
     },
     {
       id: "superposition_survey", short: "Superposition survey",

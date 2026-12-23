@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@400;600&display=swap">
-  <link rel="stylesheet" href="assets/css/style.css?v=20261125b">
+  <link rel="stylesheet" href="assets/css/style.css?v=20261223">
 
   <script>
     // Apply a saved theme before first paint to avoid a flash.
@@ -243,8 +243,49 @@
     </section>
 
     <!-- ===== Featured video ===== -->
-    <section class="section" id="video" aria-labelledby="video-title">
-      <div class="wrap video-feature">
+    <section class="section" id="video" aria-label="Videos">
+      <div class="wrap video-feature" id="video-fno-cf">
+        <div class="video-text">
+          <p class="eyebrow">Watch · New paper</p>
+          <h2 id="video-fno-cf-title">Is FNO really weak on SPDEs?</h2>
+          <p>
+            A nine-and-a-half-minute video on our new paper,
+            <a href="#pub-fno_cf" data-pub="fno_cf"><em>Don’t Worry About the Future, Live in the Present: FNO Is Already
+            a Strong Baseline for Learning SPDEs</em></a>. The Fourier neural operator (FNO) usually underperforms
+            SPDE-specific models such as NORS. We trace this to its input: supplying the entire Brownian trajectory at
+            every space-time point compresses it in the lifting layer, which imposes a strictly positive lower bound on
+            the error. Taking the instantaneous increment instead, FNO-CF improves on FNO by up to an order of magnitude
+            and surpasses NORS on the singular dynamical Φ<sup>4</sup><sub>2</sub> model, with no prior knowledge of the
+            SPDE. We also release BPHZ-Renorm, the first package for BPHZ renormalisation of model feature vectors,
+            which reduces the error of NORS by up to another order of magnitude.
+          </p>
+          <ul class="links">
+            <li><a class="primary" href="https://arxiv.org/abs/2612.27907">Paper (arXiv)</a></li>
+            <li><a href="https://github.com/EEthanShi/FNO-is-already-clean">Code</a></li>
+          </ul>
+          <details class="video-credits">
+            <summary>Music and picture credits</summary>
+            <ul>
+              <li>Music: “The End of the World” (Arthur Kent, Sylvia Dee), sung by Skeeter Davis. Closing music: opening of the theme of “The Avengers” (Alan Silvestri).</li>
+              <li>Photo of Klaus Hepp: ETH-Bibliothek Zürich, Bildarchiv, Portr_16588, 1997, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> (restyled).</li>
+              <li>Photo of Sir Patrick Stewart, 1999: Kingkongphoto &amp; www.celebrity-photos.com, via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a> (toned).</li>
+              <li>Photo of Nikolay Bogoliubov: Pravda, 1947, via Wikimedia Commons. Photo of Ostap Parasiuk: Ukrainian Mathematical Journal, 2022.</li>
+              <li>Mathematical drawings made with ManimGL, the open-source animation library by Grant Sanderson (3Blue1Brown).</li>
+              <li>The thread, growing surface, fields, fluid and curves are numerical simulations; the trees, roots, sparks and landscapes are illustrations.</li>
+            </ul>
+          </details>
+        </div>
+        <div class="video-frame">
+          <video controls preload="none" playsinline width="1280" height="720"
+                 poster="assets/img/video-fno-cf.jpg"
+                 aria-label="Don’t Worry About the Future, Live in the Present: a nine-and-a-half-minute video with burned-in Chinese and English subtitles">
+            <source src="assets/video/fno-cf.mp4" type="video/mp4">
+            <a href="assets/video/fno-cf.mp4">Download the FNO video (MP4)</a>
+          </video>
+        </div>
+      </div>
+
+      <div class="wrap video-feature" id="video-plato">
         <div class="video-text">
           <p class="eyebrow">Watch · Recent paper</p>
           <h2 id="video-title">Do AI models see the same world?</h2>
@@ -443,8 +484,8 @@
     </div>
   </footer>
 
-  <script src="assets/js/data.js?v=20261118b"></script>
-  <script src="assets/js/bibtex.js?v=20261118b"></script>
+  <script src="assets/js/data.js?v=20261223"></script>
+  <script src="assets/js/bibtex.js?v=20261223"></script>
   <script src="assets/js/main.js?v=20261118b"></script>
   <script src="assets/js/yang-mills.js?v=20261118b"></script>
   <script src="assets/js/heat2d.js?v=20261125c"></script>

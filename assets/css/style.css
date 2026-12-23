@@ -693,6 +693,11 @@ p { margin: 0 0 1em; }
 .video-text p { color: var(--muted); }
 .video-text p a { color: var(--accent); }
 .video-text .links { margin-top: 18px; }
+.video-credits { margin-top: 16px; font-size: 0.84rem; color: var(--faint); }
+.video-credits summary { cursor: pointer; width: fit-content; }
+.video-credits summary:hover { color: var(--text); }
+.video-credits ul { margin: 8px 0 0; padding-left: 1.1em; }
+.video-credits li { margin-bottom: 4px; }
 
 .video-frame {
   position: relative;
