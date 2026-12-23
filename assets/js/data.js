@@ -255,7 +255,7 @@ window.SITE = {
       venue: "arXiv", type: "preprint", status: "preprint", year: 2026,
       topics: ["stochastic"], selected: true,
       links: { arxiv: "https://arxiv.org/abs/2612.27907", code: "https://github.com/EEthanShi/FNO-is-already-clean", video: "#video-fno-cf" },
-      tldr: "The weak performance of FNO on SPDEs stems mainly from supplying the entire Brownian trajectory at every space-time point. FNO-CF takes the instantaneous increment instead, improves on FNO by up to an order of magnitude and surpasses NORS on the singular dynamical Φ<sup>4</sup><sub>2</sub> model. BPHZ-Renorm, the first package for BPHZ renormalisation of model feature vectors, reduces the error of NORS by up to another order of magnitude."
+      tldr: "FNO trails SPDE-specific models mainly because of its input: replacing the entire Brownian trajectory with the instantaneous increment cuts its error by up to an order of magnitude. We also develop BPHZ-Renorm, the first package for BPHZ renormalisation of model feature vectors, which maintains NORS’s superior performance under cross-truncation evaluation."
     },
     {
       id: "superposition_survey", short: "Superposition survey",

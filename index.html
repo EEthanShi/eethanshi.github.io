@@ -249,15 +249,12 @@
           <p class="eyebrow">Watch · New paper</p>
           <h2 id="video-fno-cf-title">Is FNO really weak on SPDEs?</h2>
           <p>
-            A nine-and-a-half-minute video on our new paper,
+            Video for our paper:
             <a href="#pub-fno_cf" data-pub="fno_cf"><em>Don’t Worry About the Future, Live in the Present: FNO Is Already
-            a Strong Baseline for Learning SPDEs</em></a>. The Fourier neural operator (FNO) usually underperforms
-            SPDE-specific models such as NORS. We trace this to its input: supplying the entire Brownian trajectory at
-            every space-time point compresses it in the lifting layer, which imposes a strictly positive lower bound on
-            the error. Taking the instantaneous increment instead, FNO-CF improves on FNO by up to an order of magnitude
-            and surpasses NORS on the singular dynamical Φ<sup>4</sup><sub>2</sub> model, with no prior knowledge of the
-            SPDE. We also release BPHZ-Renorm, the first package for BPHZ renormalisation of model feature vectors,
-            which reduces the error of NORS by up to another order of magnitude.
+            a Strong Baseline for Learning SPDEs</em></a>. FNO trails SPDE-specific models mainly because of its
+            input: replacing the entire Brownian trajectory with the instantaneous increment cuts its error by up to an
+            order of magnitude. We also develop BPHZ-Renorm, the first package for BPHZ renormalisation of
+            model feature vectors, which maintains NORS’s superior performance under cross-truncation evaluation.
           </p>
           <ul class="links">
             <li><a class="primary" href="https://arxiv.org/abs/2612.27907">Paper (arXiv)</a></li>
@@ -484,7 +481,7 @@
     </div>
   </footer>
 
-  <script src="assets/js/data.js?v=20261223"></script>
+  <script src="assets/js/data.js?v=20261223b"></script>
   <script src="assets/js/bibtex.js?v=20261223"></script>
   <script src="assets/js/main.js?v=20261118b"></script>
   <script src="assets/js/yang-mills.js?v=20261118b"></script>
